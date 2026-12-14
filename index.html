@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SumberRezeki Labs — Tool Open-Source untuk Agen AI</title>
+<meta name="description" content="SumberRezeki Labs: Indonesian-first open-source tools for AI agents. Ingat, Sambung, Unduh, Jalur Baca, Belajar Aktif. Apache-2.0.">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--tx:#e6edf3;--mut:#9da7b3;--acc:#58a6ff;--grn:#3fb950}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:2.1rem;margin:0 0 8px}.tag{color:var(--mut);font-size:1.05rem;margin:0 0 6px}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 12px;color:var(--mut);font-size:.85rem;margin:14px 6px 0 0}
+.badge b{color:var(--grn);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:36px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h2{margin:0 0 6px;font-size:1.25rem}.card h2 a{color:var(--acc);text-decoration:none}
+.card h2 a:hover{text-decoration:underline}.card p{margin:0 0 10px;color:var(--tx)}
+.card .en{color:var(--mut);font-size:.92rem}.card .meta{color:var(--mut);font-size:.85rem;margin-top:12px}
+h2.sec{margin:40px 0 10px;font-size:1.4rem}p{color:var(--tx)}ul{padding-left:20px}li{margin:6px 0}
+code{background:#21262d;border-radius:6px;padding:1px 6px;font-size:.92em}
+a{color:var(--acc)}footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>SumberRezeki Labs</h1>
+<p class="tag">Tool open-source berbahasa Indonesia untuk agen AI — privat secara bawaan, terverifikasi sebelum dipercaya.</p>
+<p class="tag"><i>Indonesian-first open-source tools for AI agents — private by default, verified before trusted.</i></p>
+<span class="badge">Lisensi <b>Apache-2.0</b></span>
+<span class="badge">CI hijau tiap push: <b>lint · tes · pindai rahasia</b></span>
+<span class="badge">Dokumentasi <b>ID + EN</b></span>
+
+<div class="grid">
+<div class="card">
+<h2><a href="https://github.com/sumberrezeki-labs/ingat">Ingat</a></h2>
+<p>Memori lokal-first untuk agen AI: berkas teks di mesin pengguna sendiri, fakta lama ditandai <i>superseded</i> bukan ditimpa, paham pola Bahasa Indonesia.</p>
+<p class="en">A local-first memory layer for AI agents: private by default, timeline-aware, fluent in Indonesian.</p>
+<p class="meta">Python · tanpa cloud · <a href="https://github.com/sumberrezeki-labs/ingat/blob/main/README.id.md">README Indonesia</a></p>
+</div>
+<div class="card">
+<h2><a href="https://github.com/sumberrezeki-labs/sambung">Sambung</a></h2>
+<p>Konektor PC untuk agen AI: analisa kemampuan mesin dulu, akses terkunci daftar-putih, semua teraudit. Stdlib murni, tanpa telemetri.</p>
+<p class="en">A PC connector for AI agents: profile the machine first, allowlist-locked access, everything audited.</p>
+<p class="meta">Python stdlib · <a href="https://github.com/sumberrezeki-labs/sambung/blob/main/README.id.md">README Indonesia</a></p>
+</div>
+<div class="card">
+<h2><a href="https://github.com/sumberrezeki-labs/unduh">Unduh</a></h2>
+<p>Pengunduh video berbahasa Indonesia di atas yt-dlp: video + subtitle + transkrip bersih, siap dipotong untuk alur klip.</p>
+<p class="en">An Indonesian-language video downloader on yt-dlp: video, subtitles, and a clean transcript, ready to clip.</p>
+<p class="meta">Python · yt-dlp · <a href="https://github.com/sumberrezeki-labs/unduh/blob/main/README.id.md">README Indonesia</a></p>
+</div>
+<div class="card">
+<h2><a href="https://github.com/sumberrezeki-labs/jalur-baca">Jalur Baca</a></h2>
+<p>Tangga eskalasi sah untuk agen membaca web: API resmi dulu, fetch ringan, indeks pencarian, browser, sampai ambil-alih manusia. Tanpa mengakali verifikasi.</p>
+<p class="en">A legitimate escalation ladder for AI-agent web reading. No verification evasion, no routing changes.</p>
+<p class="meta">Skill agen · <a href="https://github.com/sumberrezeki-labs/jalur-baca/blob/main/README.id.md">README Indonesia</a></p>
+</div>
+<div class="card">
+<h2><a href="https://github.com/sumberrezeki-labs/belajar-aktif">Belajar Aktif</a></h2>
+<p>Skill belajar aktif yang ketat: memori dulu, verifikasi klaim, audit keamanan, gerbang persetujuan manusia, uji terisolasi.</p>
+<p class="en">A strict active-learning skill: memory first, verify claims, security audit, human approval gate.</p>
+<p class="meta">Skill agen · <a href="https://github.com/sumberrezeki-labs/belajar-aktif/blob/main/README.id.md">README Indonesia</a></p>
+</div>
+</div>
+
+<h2 class="sec">Cara kami bekerja</h2>
+<ul>
+<li><b>Privat secara bawaan.</b> Data pengguna tinggal di mesin pengguna; tidak ada cloud pihak ketiga yang tidak perlu.</li>
+<li><b>Diverifikasi, bukan diklaim.</b> Setiap repo menjalankan CI pada tiap push — lint, cek format, unit test, dan pemindaian rahasia (Gitleaks). Audit keamanan dengan tes reproduksi dijalankan sebelum rilis.</li>
+<li><b>Bahasa Indonesia kelas satu.</b> Perintah, pesan, dan dokumentasi berbahasa Indonesia, dengan README Inggris untuk komunitas global.</li>
+<li><b>Jujur soal batas.</b> Tool kami tidak mengakali gerbang anti-bot, tidak menyembunyikan dependensi, dan menyatakan terus terang apa yang belum terbukti.</li>
+</ul>
+
+<h2 class="sec">Mulai</h2>
+<p>Semua tool bisa diambil langsung dari GitHub, misalnya:</p>
+<p><code>git clone https://github.com/sumberrezeki-labs/ingat</code></p>
+<p>Setiap repo berisi README Inggris dan <code>README.id.md</code> berbahasa Indonesia, lisensi Apache-2.0, dan riwayat commit yang aktif.</p>
+
+<footer>
+SumberRezeki Labs · Bali, Indonesia · Maintainer: I Wayan Desky Arianata ·
+<a href="https://github.com/0xSumberRezeki">github.com/sumberrezeki-labs</a><br>
+Seluruh proyek berlisensi Apache-2.0. Situs ini adalah halaman dokumentasi proyek open-source; tidak ada layanan komersial yang berjalan di sini.
+</footer>
+</div>
+</body>
+</html>
